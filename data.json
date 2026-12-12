@@ -1,0 +1,38 @@
+{
+  "updated": "2026-12-12",
+  "entries": [
+    {
+      "id": "2026-12-001",
+      "type": "email",
+      "target": "PayPal",
+      "title": "Your account has been limited",
+      "indicator": "support@paypa1-security.example",
+      "date": "2026-12-10",
+      "status": "active",
+      "description": "Email threatens account suspension and links to a fake login page.",
+      "red_flags": ["Lookalike sender domain (paypa1)", "Urgent 24-hour deadline", "Generic greeting"]
+    },
+    {
+      "id": "2026-12-002",
+      "type": "website",
+      "target": "DHL",
+      "title": "Pay delivery fee for your parcel",
+      "indicator": "https://dhl-parcel-status.example/pay",
+      "date": "2026-12-08",
+      "status": "active",
+      "description": "Fake tracking page that collects credit card details for a made-up fee.",
+      "red_flags": ["Domain not owned by DHL", "Payment requested for delivery"]
+    },
+    {
+      "id": "2026-12-003",
+      "type": "sms",
+      "target": "Bank",
+      "title": "Install our new security app",
+      "indicator": "+49 151 0000000",
+      "date": "2026-12-05",
+      "status": "offline",
+      "description": "SMS urges the recipient to install a fake banking security app.",
+      "red_flags": ["Link to unknown domain", "App installation requested via SMS"]
+    }
+  ]
+}
